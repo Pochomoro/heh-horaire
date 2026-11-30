@@ -1,7 +1,7 @@
 {
  "formation": "MA1 Ingénieur industriel",
  "option": "PASS Info IA et Big Data",
- "maj": "29/11/2026 14h26",
+ "maj": "30/11/2026 16h30",
  "cours": [
   {
    "date": "2026-09-14",
@@ -1999,9 +1999,7 @@
    "profs": [
     "Bouillon"
    ],
-   "salles": [
-    "2/SA"
-   ],
+   "salles": [],
    "note": "",
    "couleur": "#FCC8FF",
    "etiquette": "",
