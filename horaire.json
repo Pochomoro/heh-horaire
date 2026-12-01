@@ -1,7 +1,7 @@
 {
  "formation": "MA1 Ingénieur industriel",
  "option": "PASS Info IA et Big Data",
- "maj": "30/11/2026 16h30",
+ "maj": "01/12/2026 23h41",
  "cours": [
   {
    "date": "2026-09-14",
@@ -1991,21 +1991,6 @@
    "annule": false
   },
   {
-   "date": "2026-12-07",
-   "debut": "13:30",
-   "fin": "15:30",
-   "matiere": "Project management",
-   "type": "",
-   "profs": [
-    "Bouillon"
-   ],
-   "salles": [],
-   "note": "",
-   "couleur": "#FCC8FF",
-   "etiquette": "",
-   "annule": false
-  },
-  {
    "date": "2026-12-08",
    "debut": "08:15",
    "fin": "11:15",
@@ -2101,6 +2086,23 @@
    ],
    "salles": [
     "1/28"
+   ],
+   "note": "",
+   "couleur": "#808080",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2026-12-10",
+   "debut": "10:30",
+   "fin": "12:30",
+   "matiere": "Conseil de classe",
+   "type": "",
+   "profs": [
+    "Cremer"
+   ],
+   "salles": [
+    "1/29"
    ],
    "note": "",
    "couleur": "#808080",
@@ -2297,23 +2299,6 @@
    "date": "2026-12-18",
    "debut": "08:15",
    "fin": "10:15",
-   "matiere": "Project management",
-   "type": "",
-   "profs": [
-    "Bouillon"
-   ],
-   "salles": [
-    "2/09C"
-   ],
-   "note": "",
-   "couleur": "#FCC8FF",
-   "etiquette": "",
-   "annule": false
-  },
-  {
-   "date": "2026-12-18",
-   "debut": "10:30",
-   "fin": "12:30",
    "matiere": "Business intelligence",
    "type": "",
    "profs": [
@@ -2325,6 +2310,23 @@
    ],
    "note": "",
    "couleur": "#E73A1F",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2026-12-18",
+   "debut": "13:30",
+   "fin": "17:30",
+   "matiere": "Project management",
+   "type": "",
+   "profs": [
+    "Bouillon"
+   ],
+   "salles": [
+    "2/09C"
+   ],
+   "note": "",
+   "couleur": "#FCC8FF",
    "etiquette": "",
    "annule": false
   }
