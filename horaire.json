@@ -1,7 +1,7 @@
 {
  "formation": "MA1 Ingénieur industriel",
  "option": "PASS Info IA et Big Data",
- "maj": "01/12/2026 23h41",
+ "maj": "03/12/2026 04h52",
  "cours": [
   {
    "date": "2026-09-14",
@@ -1907,7 +1907,7 @@
   },
   {
    "date": "2026-12-03",
-   "debut": "08:15",
+   "debut": "08:30",
    "fin": "12:30",
    "matiere": "Intercultural communication",
    "type": "",
@@ -1915,7 +1915,7 @@
     "Parmentier"
    ],
    "salles": [
-    "2/09A"
+    "2/SA"
    ],
    "note": "",
    "couleur": "#A0D0D8",
@@ -1949,7 +1949,7 @@
     "Parmentier"
    ],
    "salles": [
-    "2/09A"
+    "2/SA"
    ],
    "note": "",
    "couleur": "#A0D0D8",
@@ -2327,6 +2327,332 @@
    ],
    "note": "",
    "couleur": "#FCC8FF",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2027-01-05",
+   "debut": "08:30",
+   "fin": "17:30",
+   "matiere": "Project management",
+   "type": "Examen Oral",
+   "profs": [
+    "Bouillon"
+   ],
+   "salles": [
+    "2/11"
+   ],
+   "note": "",
+   "couleur": "#FCC8FF",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2027-01-06",
+   "debut": "08:30",
+   "fin": "10:30",
+   "matiere": "Cybersécurité 1",
+   "type": "Examen Ecrit",
+   "profs": [
+    "Lerat"
+   ],
+   "salles": [
+    "1/29"
+   ],
+   "note": "",
+   "couleur": "#808080",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2027-01-07",
+   "debut": "09:30",
+   "fin": "12:30",
+   "matiere": "Anglais",
+   "type": "",
+   "profs": [
+    "Remacle"
+   ],
+   "salles": [
+    "2/SA"
+   ],
+   "note": "TEST TOEIC",
+   "couleur": "#FF80FF",
+   "etiquette": "sans",
+   "annule": false
+  },
+  {
+   "date": "2027-01-07",
+   "debut": "13:30",
+   "fin": "16:30",
+   "matiere": "Anglais",
+   "type": "",
+   "profs": [
+    "Remacle"
+   ],
+   "salles": [
+    "2/SA"
+   ],
+   "note": "Test TOEIC",
+   "couleur": "#FF80FF",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2027-01-08",
+   "debut": "08:30",
+   "fin": "10:30",
+   "matiere": "L'entreprise:Cont.Struc & enje",
+   "type": "Examen Ecrit",
+   "profs": [
+    "Baras"
+   ],
+   "salles": [
+    "2/SA"
+   ],
+   "note": "",
+   "couleur": "#808080",
+   "etiquette": "pass",
+   "annule": false
+  },
+  {
+   "date": "2027-01-08",
+   "debut": "10:45",
+   "fin": "17:30",
+   "matiere": "L'entreprise:Cont.Struc & enje",
+   "type": "Examen Oral",
+   "profs": [
+    "Baras"
+   ],
+   "salles": [
+    "1/11"
+   ],
+   "note": "",
+   "couleur": "#808080",
+   "etiquette": "pass",
+   "annule": false
+  },
+  {
+   "date": "2027-01-12",
+   "debut": "09:30",
+   "fin": "11:30",
+   "matiere": "Bases de données",
+   "type": "Examen Ecrit",
+   "profs": [
+    "Cremer"
+   ],
+   "salles": [
+    "1/29"
+   ],
+   "note": "",
+   "couleur": "#008080",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2027-01-13",
+   "debut": "13:30",
+   "fin": "15:30",
+   "matiere": "Rech opérationnelle",
+   "type": "Examen Ecrit",
+   "profs": [
+    "Hubert"
+   ],
+   "salles": [
+    "1/25"
+   ],
+   "note": "",
+   "couleur": "#5500F8",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2027-01-15",
+   "debut": "13:00",
+   "fin": "17:00",
+   "matiere": "Chimie",
+   "type": "Examen Ecrit",
+   "profs": [
+    "Deprez"
+   ],
+   "salles": [
+    "1/29"
+   ],
+   "note": "",
+   "couleur": "#80FFFF",
+   "etiquette": "pass",
+   "annule": false
+  },
+  {
+   "date": "2027-01-18",
+   "debut": "08:30",
+   "fin": "10:30",
+   "matiere": "Infrastructures centralisées",
+   "type": "Examen Ecrit",
+   "profs": [
+    "Szczepanski"
+   ],
+   "salles": [
+    "1/27"
+   ],
+   "note": "",
+   "couleur": "#43B061",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2027-01-20",
+   "debut": "08:30",
+   "fin": "10:00",
+   "matiere": "Informatique embarquée",
+   "type": "Examen Ecrit",
+   "profs": [
+    "Maillez"
+   ],
+   "salles": [
+    "1/26"
+   ],
+   "note": "",
+   "couleur": "#F80379",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2027-01-20",
+   "debut": "10:00",
+   "fin": "11:00",
+   "matiere": "Systèmes embarqués",
+   "type": "Examen Labo",
+   "profs": [
+    "Maillez"
+   ],
+   "salles": [
+    "1/26"
+   ],
+   "note": "",
+   "couleur": "#90B417",
+   "etiquette": "",
+   "annule": false
+  },
+  {
+   "date": "2027-01-22",
+   "debut": "08:30",
+   "fin": "18:00",
+   "matiere": "Journée de récupération",
+   "type": "",
+   "profs": [
+    "Arnaud",
+    "Avaert",
+    "Besanger",
+    "Bienfait",
+    "Delchevalerie",
+    "Chardome",
+    "Coornaert",
+    "Cort",
+    "Cremer",
+    "Deckers",
+    "Deprez",
+    "Desmet",
+    "Dubray",
+    "Dupuis",
+    "Froment",
+    "Gryspeert",
+    "Hubert",
+    "Isidoro",
+    "Lebailly",
+    "Lenoir",
+    "Leonet",
+    "Maillez",
+    "Malaise",
+    "Mandoux",
+    "Maslowski",
+    "Mercier",
+    "Miller",
+    "Naizy",
+    "Noel",
+    "Paulet",
+    "Petein",
+    "Peto",
+    "Quevy",
+    "Remacle",
+    "Ridelaire",
+    "Sottiaux",
+    "Souris",
+    "Tricarico",
+    "VanDamme",
+    "Vandeville",
+    "Pietrzak",
+    "Scopel",
+    "Timmermans",
+    "Derville",
+    "Delannay",
+    "Conjaerts",
+    "Taira",
+    "Sclavons",
+    "Biondo",
+    "Carlier",
+    "Claus",
+    "Lerat",
+    "Michiels",
+    "Vassart",
+    "VAN KONINCKXLOO",
+    "Masullo",
+    "Devilers",
+    "Fanchon",
+    "Delle Monache",
+    "Gontel",
+    "Vermeylen",
+    "Ferauge",
+    "Pietka",
+    "Mathot",
+    "Depreter",
+    "Merzbach",
+    "Volral",
+    "Cultrera",
+    "Bouillon",
+    "Hacquin",
+    "Berrah",
+    "DSTStd",
+    "etudiantdst",
+    "Merzbach",
+    "Colot",
+    "Dhyne",
+    "Michel",
+    "Heldenbergh",
+    "D'Hondt",
+    "Dambrin",
+    "Couniot",
+    "Thieffry",
+    "Rivière",
+    "Szczepanski",
+    "Geenens",
+    "Stanicki",
+    "Vachadez",
+    "Semoulin",
+    "Maes",
+    "Walravens",
+    "Pirson",
+    "Branders",
+    "Parmentier",
+    "Blondeel",
+    "Van Damme",
+    "Janssens",
+    "Brogniaux",
+    "Clantin",
+    "Lago",
+    "Roland",
+    "Delmotte",
+    "Petit",
+    "Huybrechts",
+    "Quevy",
+    "Decrème",
+    "Finet",
+    "Gaussin",
+    "Drugmand"
+   ],
+   "salles": [],
+   "note": "",
+   "couleur": "#808080",
    "etiquette": "",
    "annule": false
   }
